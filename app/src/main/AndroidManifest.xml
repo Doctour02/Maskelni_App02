@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Fitness App"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
+
+        <!-- L'écran de connexion est le premier écran -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Écran d'inscription -->
+        <activity android:name=".RegisterActivity" />
+
+        <!-- Écran d'accueil (choix des muscles) -->
+        <activity android:name=".HomeActivity" />
+
+        <!-- Écran de liste d'exercices -->
+        <activity android:name=".ExerciceListActivity" />
+
+        <!-- Écran de détails d'un exercice -->
+        <activity android:name=".ExerciceDetailActivity" />
+
+        <!-- MainActivity (non utilisé mais gardé) -->
+
+
+    </application>
+
+</manifest>
